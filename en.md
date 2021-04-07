@@ -1,4 +1,4 @@
-# Droid Dashcam FAQ (answers to frequent questions, feature requests, also for some other annoying stuff from some users):
+# Droid Dashcam FAQ (answers to frequent questions):
 
 **Q: Video Stabilization (EIS, Electronic stabilization) is not available in the app.**
 
