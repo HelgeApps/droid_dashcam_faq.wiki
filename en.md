@@ -18,15 +18,15 @@
    - Camera (video recording)
    - Microphone (audio recording)
    - Android native media recorder module (which uses CPU and GPU of device to encode video and to draw subtitles on each camera frame)
-   Looks much difficult than a social app, doesn't? :)
-   So basically it's not issue of the app, all these modules will may drain your battery.
-   But to save battery you can lower values of some settings or disable them, for example:
+Looks much difficult than a social app, doesn't? :)
+So basically it's not issue of the app, all these modules will may drain your battery.
+But to save battery you can lower values of some settings or disable them, for example:
    - set lower video resolution at "Settings/Video Settings/Video resolution" (usually it's 1920x1080 by default, set it 1280x720 or lower)
    - set lower values of FPS range at "Settings/Video Settings/Max frames per second"
    - disable address subtitles at "Settings/Subtitles Settings/Subtitles Address Overlay" (because app uses your network data to get it on GPS coordinates updates) or make updates less frequent, you can do it at "Settings/Subtitles Settings/Update Address Frequency"
    - disable audio recording at "Settings/Audio Settings/Audio recording" (uses your device microphone)
    - record videos with screen turned off or lower brightness of you your device screen at system settings
-   And you have to use a good charger for your device in the car. You should no use the app without charger.
+And you have to use a good charger for your device in the car. You should no use the app without charger.
 
 
 **Q: Recording from two cameras (back and front) at the same time.**
