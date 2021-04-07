@@ -1,7 +1,6 @@
 # Droid Dashcam FAQ (answers to frequent questions, feature requests, also for some other annoying stuff from some users):
 
 **Q: Video Stabilization (EIS, Electronic stabilization) is not available in the app.**
-
 **A:** It's not supported by your current selected camera in the app settings (not all cameras support stabilization) or it's restricted by your device manufacture. Manufacturers often restrict its use and it's available only for standard Camera app. You can read more about limitations for other apps here https://stackoverflow.com/a/66234509/7767664
 
 **Q: Multiple cameras / wide lens camera not available in the app.**
