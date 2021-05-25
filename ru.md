@@ -62,7 +62,9 @@
 **В: Запуск/остановка записи из другого приложения (Tasker, Automate)**
 
 **О:** начать/остановить запись из другого приложения можно запустив фоновую службу (сервис) записи Droid Dashcam с помощью `Intent`:
+
 _Action_ - `com.helge.droiddashcam.START_RECORDING` или `com.helge.droiddashcam.STOP_RECORDING`,
+
 _Package_ - `com.helge.droiddashcam`
 
 Пример запуска записи в Automate:
