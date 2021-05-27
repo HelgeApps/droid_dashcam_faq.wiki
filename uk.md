@@ -69,11 +69,11 @@ _Package_ - `com.helge.droiddashcam`
 
 Приклад запуску запису в ** Automate **:
 
-![Automate start Droid Dashcam recording service] (https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.png)
+![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.png)
 
 Приклад запуску запису в ** Tasker **:
 
-![Tasker start Droid Dashcam recording service] (https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%201_1.png)
-![Tasker start Droid Dashcam recording service] (https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%202-3_1.png)
+![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%201_1.png)
+![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%202-3_1.png)
 
 p.s. на Android 11 перший запуск запису з іншої програми повинен відбуватися, коли екран розблоковано, тому що в фоні не можна запустити сервіс і використовувати камеру в ньому, потрібно зробити додаток хоча б раз видимим (нове обмеження) - якщо екран розблоковано, то по команді старт запису додаток відкриється (буде видно користувачеві) і почнеться запис, наступні команди вже можна в фоні виконувати при заблокованому і вимкненому екрані телефону, якщо не закрити сервіс вручну. Тому краще, щоб він постійно висів в повідомленнях, щоб можна було в будь-який момент команду старту запису викликати при заблокованому екрані.
