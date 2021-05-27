@@ -66,7 +66,7 @@ If the speed values ​​are bad, then try the old "Location Manager" method. I
 
 **A:** You can start/stop recording from another application by starting the background recording service of the Droid Dashcam using the `Intent`:
 
-_Action_ - `com.helge.droiddashcam.START_RECORDING` or` com.helge.droiddashcam.STOP_RECORDING`,
+_Action_ - `com.helge.droiddashcam.START_RECORDING` or `com.helge.droiddashcam.STOP_RECORDING`,
 
 _Package_ - `com.helge.droiddashcam`
 
