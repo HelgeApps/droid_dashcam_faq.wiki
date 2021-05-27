@@ -63,7 +63,7 @@
 
 **В:** почати/зупинити запис з іншої програми можна запустивши фонову службу (сервіс) запису Droid Dashcam за допомогою `Intent`:
 
-_Action_ - `com.helge.droiddashcam.START_RECORDING` або` com.helge.droiddashcam.STOP_RECORDING`,
+_Action_ - `com.helge.droiddashcam.START_RECORDING` або `com.helge.droiddashcam.STOP_RECORDING`,
 
 _Package_ - `com.helge.droiddashcam`
 
