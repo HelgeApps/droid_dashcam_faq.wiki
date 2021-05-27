@@ -67,11 +67,11 @@ _Action_ - `com.helge.droiddashcam.START_RECORDING` або` com.helge.droiddashc
 
 _Package_ - `com.helge.droiddashcam`
 
-Приклад запуску запису в ** Automate **:
+Приклад запуску запису в **Automate**:
 
 ![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.png)
 
-Приклад запуску запису в ** Tasker **:
+Приклад запуску запису в **Tasker**:
 
 ![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%201_1.png)
 ![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%202-3_1.png)
