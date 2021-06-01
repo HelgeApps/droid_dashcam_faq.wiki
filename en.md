@@ -53,7 +53,7 @@ Solutions: try to format it, limit the maximum volume for video recording on the
 ### Q: The camera or GPS does not work in the background, after a while the camera in the background turns off, error happens.
 
 **A:** It only depends on your phone, because it's a system error and the application cannot control it in any way. Often such problems happen with Huawei and also with little-known Chinese devices. On Samsung and Pixel it will work without problems in the background, and if your model isn't like this, then the conclusion is obvious - the problem is in the device.
-Possible solutions: add the app to exclusions for optimization/energy battery saving and other background restrictions (if available on your phone) so that the app can run in the background without interruption.
+Possible solutions: add the app to exclusions for optimization/energy battery saving and other background restrictions (if available on your phone) so that the app can run in the background without interruption. Also read about your phone ad https://dontkillmyapp.com/
 
 ### Q: GPS - bad speed values, GPS accuracy
 
