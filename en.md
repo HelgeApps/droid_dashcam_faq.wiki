@@ -79,13 +79,15 @@ If you already have such device then you can just try it. But if are just going 
 
 **A:** Videos are saved locally but please use Google Drive / OneDrive apps to backup your videos or any other cloud apps. If you had them installed before, please check those apps (they may haved sync your videos already, if not then add the folder of DroidDashcam videos folder to the cloud app)
 
-### Q: Start/stop recording from another application (Tasker, Automate)
+### Q: Start/stop recording from another application (Tasker, Automate), and it works for Android 14 as well
 
-**A:** You can start/stop recording from another application by starting the background recording service of the Droid Dashcam using the `Intent`:
-
-_Action_ - `com.helge.droiddashcam.START_RECORDING` or `com.helge.droiddashcam.STOP_RECORDING`,
+**A:** You can start/stop recording from another application by starting the an Activity of the Droid Dashcam using the `Intent`:
 
 _Package_ - `com.helge.droiddashcam`
+
+_Activity class_ - `com.helge.droiddashcam.ui.ActivityStartRecording`
+
+_Action_ - `com.helge.droiddashcam.START_RECORDING` or `com.helge.droiddashcam.STOP_RECORDING`
 
 An example of starting recording with **Automate**:
 
@@ -97,4 +99,7 @@ An example of starting recording with **Tasker**:
 ![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%201_1.png)
 ![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%202-3_1.png)
 
-For both Automate and Tasker apps you need to grant "Appear on top" permission
+For both Automate and Tasker apps you need to grant "Appear on top" permission:
+
+![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_3.jpg)
+
