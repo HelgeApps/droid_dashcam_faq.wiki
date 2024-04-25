@@ -96,8 +96,8 @@ An example of starting recording with **Automate**:
 
 An example of starting recording with **Tasker**:
 
-![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%201_1.png)
-![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%202-3_1.png)
+![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_1.jpg)
+![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_2.jpg)
 
 For both Automate and Tasker apps you need to grant "Appear on top" permission:
 
