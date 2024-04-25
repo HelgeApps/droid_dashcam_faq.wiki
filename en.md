@@ -34,6 +34,8 @@ But to save battery you can lower values of some settings or disable them, for e
 
 And you have to use a good charger for your device in the car. You should no use the app without charger.
 
+There is also an option “Keep the CPU on (Wake Lock)” at the "Settings / AutoStart Recording" screen, which can be disabled to save the battery power while app waits for events (BT, AUX, Charging) to autostart recording.
+
 
 ### Q: Recording from two cameras (back and front) at the same time.
 
@@ -87,11 +89,12 @@ _Package_ - `com.helge.droiddashcam`
 
 An example of starting recording with **Automate**:
 
-![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.png)
+![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.jpg)
+![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_2.jpg)
 
 An example of starting recording with **Tasker**:
 
 ![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%201_1.png)
 ![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker%202-3_1.png)
 
-p.s. on Android 11 the first start of recording from another application should occur when the screen is unlocked, because in the background you cannot start the service and use the camera right away, you need to make the application visible at least once (new restriction) - if the screen is unlocked, then on the start recording command the application will be opened (it will be visible to you) and recording will start, subsequent commands after that can be executed in the background when device is locked and screen is turned off, if you do not close the service manually. Therefore, it is better that the service constantly available in notifications so that you can execute the start recording command at any time when the screen is locked.
+For both Automate and Tasker apps you need to grant "Appear on top" permission
