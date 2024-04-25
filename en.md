@@ -87,6 +87,7 @@ If you already have such device then you can just try it. But if are just going 
 ### Q: CAN'T PLAY VIDEO, BROKEN VIDEO FILE, UNPLAYABLE, RESTORE VIDEO FILE
 
 **A:** You can try to play them on PC, also you can try to restore broken files using some recover video apps (available for Android and Windows), such apps need any other non-broken (playable) video with similar quality (just copy a non-broken video from DroidDashcam) to fix a broken one.
+
 For example you try https://fix.video/ website to fix your corrupted records.
 
 ### Q: Start/stop recording from another application (Tasker, Automate), and it works for Android 14 as well
