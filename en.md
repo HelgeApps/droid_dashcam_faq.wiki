@@ -11,11 +11,11 @@ It's known that Samsung S23 Ultra supports it for all apps now. So there mb some
 **A:** Access to all cameras can be restricted by your device manufacture, they may not have exposed all cameras to be used by other apps. In such case it will be available only for standard Camera app. Usually all cameras available for any apps on Samsung and Pixel devices. For Pixel please use zoom out on the main screen to switch to ultra wide lens camera, for Samsung you can also change the camera in the settings. Most brand Chinese devices hides ultra wide lens camera for third party apps (from Google Play), though app still tries to find hidden cameras you may not be able to use it (there will be an error, so in this case you can only use default back or front cameras)
 
 
-### Q: Battery usage is high, battery drains fast, device becomes hot.
+### Q: Battery usage is high, battery drains fast, device becomes hot (Over heat).
 
 **A:** Well.. let's figure it out. First it's not just another social app which usually just needs only Internet from your device, it's a dashcam app which needs quite a lot of modules of your device:
    - GPS module (to get speed and coordinates to draw them all as labels on video frames)
-   - Network cellular module (GPS module can use it and app needs it to get current address from GPS coordinates)
+   - Network cellular module (GPS module can use it and app needs it to get the current address from GPS coordinates)
    - Camera (video recording)
    - Microphone (audio recording)
    - Android native media recorder module (which uses CPU and GPU of device to encode video and to draw subtitles on each camera frame)
@@ -27,10 +27,11 @@ So basically it's not issue of the app, all these modules will may drain your ba
 But to save battery you can lower values of some settings or disable them, for example:
 
    - set lower video resolution at "Settings/Video Settings/Video resolution" (usually it's 1920x1080 by default, set it 1280x720 or lower)
-   - set lower values of FPS range at "Settings/Video Settings/Max frames per second"
-   - disable address subtitles at "Settings/Subtitles Settings/Subtitles Address Overlay" (because app uses your network data to get it on GPS coordinates updates) or make updates less frequent, you can do it at "Settings/Subtitles Settings/Update Address Frequency"
+   - set lower values of FPS range at "Settings/Video Settings/Max frames per second", it's not recommended to set it 60 FPS, it's better to use 24
+   - RECOMMENDED: disable address subtitles at "Settings/Subtitles Settings/Subtitles Address Overlay" and "Settings/Interface/Select elements to be shown on screen". Because app uses your cellular data to fetch the current address from Google service on each location update. Or make updates less frequent, you can do it at "Settings/Subtitles Settings/Update Address Frequency"
    - disable audio recording at "Settings/Audio Settings/Audio recording" (uses your device microphone)
-   - record videos with screen turned off or lower brightness of you your device screen at system settings
+   - record videos with screen (display) turned off or lower brightness of your device's display at the system settings
+   - use only GPS satellites for updating your location and disable cellular data (to disable Google location network service), you can do it by opening "Settings/Other settings", for "Location provider method" option select "Location Manager" and then enable "Update location using GPS only" option. It also may improve GPS coordinates and speed accuracy when using only GPS satellites.
 
 And you have to use a good charger for your device in the car. You should no use the app without charger.
 
@@ -66,9 +67,10 @@ For the GPS there is also background location permission, please grant it for th
 
 **A:** First: Please test GPS and Speed detection only outside! The app only takes speed values ​​from the GPS module of your device. You need to make sure that a phone has a good signal to satellites, do not test in closed buildings, there are cases that when a phone is connected to the car outlet (charger) the GPS error increases or other interference in the car can cause it.
 You can check GPS accuracy (error in meters) using the following application https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2 (test it in a car with a charger and just on the street - on foot, without charger, and compare GPS error/accuracy).
-There are also two methods for getting location in Android. In Droid Dashcam, you can change the method in Settings/Other settings.
+There are also two methods for getting location in Android. In Droid Dashcam, you can change the method in "Settings/Other settings".
 If the speed values ​​are bad, then try the old "Location Manager" method. If the values ​​are zero or are rarely updated, then try the new "Fused Location Provider API" method.
 To get the most accurate speed you can go to "Settings/Other Settings/Location (GPS) provider method" and set it to "Location Manager", also enable "Update location using GPS only".
+![GPS best accuracy without cellular data](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/gps_speed_best.jpg)
 
 ### Q: HEAD UNIT, CAR RADIO (it works/doesn't work?)
 
