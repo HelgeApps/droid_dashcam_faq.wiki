@@ -70,7 +70,7 @@ You can check GPS accuracy (error in meters) using the following application htt
 There are also two methods for getting location in Android. In Droid Dashcam, you can change the method in "Settings/Other settings".
 If the speed values ​​are bad, then try the old "Location Manager" method. If the values ​​are zero or are rarely updated, then try the new "Fused Location Provider API" method.
 To get the most accurate speed you can go to "Settings/Other Settings/Location (GPS) provider method" and set it to "Location Manager", also enable "Update location using GPS only".
-![GPS best accuracy without cellular data](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/gps_speed_best.jpg)
+![GPS best accuracy without cellular data](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/gps_speed_best.png)
 
 ### Q: HEAD UNIT, CAR RADIO (it works/doesn't work?)
 
