@@ -114,3 +114,10 @@ For both Automate and Tasker apps you need to grant "Appear on top" permission:
 
 ![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_3.jpg)
 
+### Q: NIGHT RECORDING
+
+**A:** To improve recording in the dark, select the correct FPS range - the first value should be minimal, the second higher, for example 8-30, 8-24, 5-24, 10-24. Lower value is usually set for night mode because it improves visibility. Also select infinity focus for night mode. Then it all depends on the phone, the app can't change camera hardware to make it recording better or worse in the dark.
+
+### Q: PHONE CALL CONTINUE RECORDING
+
+**A:** So during a call most phones in many countries do not allow you to use the microphone in other apps. It's known that in countries like India it's allowed to record your phone calls, so it may work only in such countries but it also depends on phone limitations itself.
