@@ -2,11 +2,11 @@
 
 ### Q: Video Stabilization (EIS, Electronic stabilization) is not available in the app.
 
-**A:** It's not supported by your current selected camera in the app settings (not all cameras support stabilization) or it's restricted by your device manufacture. Manufacturers often restrict its use and it's available only for standard Camera app. You can read more about limitations for other apps here https://stackoverflow.com/a/66234509/7767664
+**A:** It's not supported by your current selected camera in the app settings (not all cameras support stabilization) or it's restricted by your device manufacture (which is very common). Manufacturers often restrict its use and it's available only for standard Camera app. You can read more about limitations for other apps here https://stackoverflow.com/a/66234509/7767664
 It's known that Samsung S23 Ultra supports it for all apps now. So there mb some other newest phones which allow it as well. So for most older phones it won't be available.
 
 
-### Q: Multiple cameras / ultra wide lens camera not available in the app.
+### Q: Multiple cameras / Ultra Wide Lens camera not available in the app.
 
 **A:** Access to all cameras can be restricted by your device manufacture, they may not have exposed all cameras to be used by other apps. In such case it will be available only for standard Camera app. Usually all cameras available for any apps on Samsung and Pixel devices. For Pixel please use zoom out on the main screen to switch to ultra wide lens camera, for Samsung you can also change the camera in the settings. Most brand Chinese devices hides ultra wide lens camera for third party apps (from Google Play), though app still tries to find hidden cameras you may not be able to use it (there will be an error, so in this case you can only use default back or front cameras)
 
@@ -47,18 +47,20 @@ There is also an option “Keep the CPU on (Wake Lock)” at the "Settings / Aut
 
 ### Q: Problems with the memory card (microSD) - does not delete files / there are no files on the card, but the memory is full
 
-**О:** The only problem here is in the card itself and the application has nothing to do with it... (for app it doesn't matter where to write video files), it should normally record and write to the memory of phone (the logic is the same as with microSD card). Cards do not last long with constant writing to them.
-Solutions: try to format it, limit the maximum volume for video recording on the card (Settings/Other settings/Max. volume of all videos), do not allow it to fill all the space of the card, otherwise there will be glitches, buy another card, of a higher quality class, a desirable small volume, record to the phone memory instead of an external microSD card.
+**A:** Some smartphones can work bad with continuous recording and files deleting (loop recording) on SD cards. You can try a different SD card (much less capacity, a better class, different manufacture) or record to built-in phone storage instead which is more stable. For the app it doesn't matter where to write video files - the logic is the same for both phone storage and SD card, so there something wrong can be with Android OS or SD card itself.
+Solutions: try to format it, limit the maximum volume for video recording on the card (Settings/Other settings/Max. volume of all videos), do not allow it to fill all the space of the card, otherwise there will be glitches, buy another card, of a higher quality class, a desirable small volume, record to the phone memory instead of an external microSD card. Also some users reported that if you connect a corrupted SD card to PC to access files and then you can fix it for Android device without formatting by deleting some failed recent recordings.
 
 ### Q: 4K/8K resolutions, 60 FPS (frames per second) not available in the app.
 
-**A:** Many phone manufactures don't allow high resolutions (4k/8K) for third-party apps (installed from Goodge Play), so it will be available only for their native camera app, also 60 FPS is usually available only to for native camera app. So developers don't restrict anything, we just getting list of resolutions and fps by the system may filter it for us.
+**A:** Many phone manufactures don't allow high resolutions (4k/8K) for third-party apps (installed from Goodge Play), so it will be available only for their native camera app, also 60 FPS is usually available only to for native camera app. So developers don't restrict anything, the system (phone manufacture) may restrict. For example 4K resolution and 60 FPS are available on modern devices like Samsung S24 Ultra in any apps.
 
 ### Q: The App, Camera or GPS does not work in the background, after a while the camera/app in the background turns off, error happens.
 
-**A:** It only depends on user's phone, because it's a system error and the application cannot control it in any way. Often such problems happen with Huawei and also with other Chinese devices. On Samsung (at least with S series) and Pixel should work without problems in the background.
-Possible solutions: it's important to exclude the app from batter optimization (energy battery saving) and other background restrictions (if available on your phone) so that the app can run in the background without interruption. Also please read about your phone at https://dontkillmyapp.com/
+**A:** It only depends on user's phone, because it's a system error and the application cannot control it in any way. Often such problems happen with Huawei and also with other Chinese devices. On Samsung (at least with S series) and Pixel it should work without problems in the background.
+Possible solutions: it's important to exclude the app from battery optimization - make it **unrestricted** (energy battery saving) and other background restrictions (if available on your phone) so that the app can run in the background without interruption. Also please read about your phone at https://dontkillmyapp.com/
 For the GPS there is also background location permission, please grant it for the app if you didn't do it before.
+
+![Disabe battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/battery_optimization.jpg)
 
 ### Q: GPS - bad speed values, GPS accuracy
 
@@ -81,7 +83,7 @@ If you already have such device then you can just try it. But if are just going 
 
 ### Q: Start/stop recording from another application (Tasker, Automate), and it works for Android 14 as well
 
-**A:** You can start/stop recording from another application by starting the an Activity of the Droid Dashcam using the `Intent`:
+**A:** You can start/stop recording from another application by starting an Activity of Droid Dashcam using the `Intent`:
 
 _Package_ - `com.helge.droiddashcam`
 
