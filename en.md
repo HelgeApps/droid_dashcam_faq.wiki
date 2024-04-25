@@ -80,9 +80,14 @@ It may not work for most car head units because usually all of them are brand-Ch
 Some users report that it works on their head unit device and some report it doesn't, so it's 50/50.
 If you already have such device then you can just try it. But if are just going to buy it then it may not work with this app (taking a risk)
 
-### Q: BACKUP / RESTORE A VIDEO FILE
+### Q: BACKUP / RESTORE A DELETED VIDEO FILE
 
 **A:** Videos are saved locally but please use Google Drive / OneDrive apps to backup your videos or any other cloud apps. If you had them installed before, please check those apps (they may haved sync your videos already, if not then add the folder of DroidDashcam videos folder to the cloud app)
+
+### Q: CAN'T PLAY VIDEO, BROKEN VIDEO FILE, UNPLAYABLE, RESTORE VIDEO FILE
+
+**A:** You can try to play them on PC, also you can try to restore broken files using some recover video apps (available for Android and Windows), such apps need any other non-broken (playable) video with similar quality (just copy a non-broken video from DroidDashcam) to fix a broken one.
+For example you try https://fix.video/ website to fix your corrupted records.
 
 ### Q: Start/stop recording from another application (Tasker, Automate), and it works for Android 14 as well
 
