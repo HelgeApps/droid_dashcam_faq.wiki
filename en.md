@@ -86,13 +86,13 @@ If you already have such device then you can just try it. But if are just going 
 
 ### Q: CAN'T PLAY VIDEO, BROKEN VIDEO FILE, UNPLAYABLE, RESTORE VIDEO FILE
 
-**A:** You can try to play them on PC, also you can try to restore broken files using some recover video apps (available for Android and Windows), such apps need any other non-broken (playable) video with similar quality (just copy a non-broken video from DroidDashcam) to fix a broken one.
+**A:** You can try to play them on PC, also you can try to restore broken files using some recover video apps (available for Android and Windows), such apps need any other non-broken (playable) video with similar quality (just copy a non-broken video from DroidDashcam folder) to fix a broken one.
 
 For example you try https://fix.video/ website to fix your corrupted records.
 
 ### Q: Start/stop recording from another application (Tasker, Automate), and it works for Android 14 as well
 
-**A:** You can start/stop recording from another application by starting an Activity of Droid Dashcam using the `Intent`:
+**A:** You can start/stop recording from another application by starting an "Activity" of the app using the "`Intent`":
 
 _Package_ - `com.helge.droiddashcam`
 
@@ -102,17 +102,17 @@ _Action_ - `com.helge.droiddashcam.START_RECORDING` or `com.helge.droiddashcam.S
 
 An example of starting recording with **Automate**:
 
-![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.jpg)
-![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_2.jpg)
+![Automate - start recording](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.jpg)
+![Automate - start recording](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_2.jpg)
 
 An example of starting recording with **Tasker**:
 
-![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_1.jpg)
-![Tasker start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_2.jpg)
+![Tasker - start recording](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_1.jpg)
+![Tasker - start recording](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_2.jpg)
 
 For both Automate and Tasker apps you need to grant "Appear on top" permission:
 
-![Automate start Droid Dashcam recording service](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_3.jpg)
+![Automate - disable battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_3.jpg)
 
 ### Q: NIGHT RECORDING
 
