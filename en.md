@@ -59,7 +59,6 @@ Solutions: try to format it, limit the maximum volume for video recording on the
 
 **A:** It only depends on user's phone, because it's a system error and the application cannot control it in any way. Often such problems happen with Huawei and also with other Chinese devices. On Samsung (at least with S series) and Pixel it should work without problems in the background.
 Possible solutions: it's important to exclude the app from battery optimization - make it **unrestricted** (energy battery saving) and other background restrictions (if available on your phone) so that the app can run in the background without interruption. Also please read about your phone at https://dontkillmyapp.com/
-For the GPS there is also background location permission, please grant it for the app if you didn't do it before.
 
 ![Disabe battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/battery_optimization.jpg)
 
@@ -82,11 +81,11 @@ If you already have such device then you can just try it. But if are just going 
 
 ### Q: BACKUP / RESTORE A DELETED VIDEO FILE
 
-**A:** Videos are saved locally but please use Google Drive / OneDrive apps to backup your videos or any other cloud apps. If you had them installed before, please check those apps (they may haved sync your videos already, if not then add the folder of DroidDashcam videos folder to the cloud app)
+**A:** Videos are saved locally but please use Google Drive / OneDrive apps to backup your videos or any other cloud apps. If you had them installed before, please check those apps (they may have sync your videos already, if not then just add the folder of app videos folder to the cloud app)
 
 ### Q: CAN'T PLAY VIDEO, BROKEN VIDEO FILE, UNPLAYABLE, RESTORE VIDEO FILE
 
-**A:** You can try to play them on PC, also you can try to restore broken files using some recover video apps (available for Android and Windows), such apps need any other non-broken (playable) video with similar quality (just copy a non-broken video from DroidDashcam folder) to fix a broken one.
+**A:** You can try to play them on PC, also you can try to restore broken files using some recover video apps (available for Android and Windows), such apps need any other unbroken video with similar quality (just copy a video from app folder) to fix a broken one.
 
 For example you try https://fix.video/ website to fix your corrupted records.
 
