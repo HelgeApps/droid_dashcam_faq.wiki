@@ -26,6 +26,7 @@ So basically it's not issue of the app, all these modules will may drain your ba
 
 But to save battery you can lower values of some settings or disable them, for example:
 
+   - GPS significantly uses the battery, so you can turn off all GPS data and the current address (for subtitles and on the main screen in the interface settings), since for recordings from the DVR the most important thing is information about the time on the video
    - set lower video resolution at "Settings/Video Settings/Video resolution" (usually it's 1920x1080 by default, set it 1280x720 or lower)
    - set lower values of FPS range at "Settings/Video Settings/Max frames per second", it's not recommended to set it 60 FPS, it's better to use 24
    - RECOMMENDED: disable address subtitles at "Settings/Subtitles Settings/Subtitles Address Overlay" and "Settings/Interface/Select elements to be shown on screen". Because app uses your cellular data to fetch the current address from Google service on each location update. Or make updates less frequent, you can do it at "Settings/Subtitles Settings/Update Address Frequency"
