@@ -92,13 +92,13 @@
 
 ### Q: Початок/зупинка запису з іншої програми (Tasker, Automate), і це також працює для Android 14
 
-**A:** Ви можете розпочати/зупинити запис з іншої програми, розпочавши дію Droid Dashcam за допомогою `Intent`:
+**A:** Ви можете розпочати/зупинити запис з іншої програми, розпочавши Activity за допомогою `Intent`:
 
-_Пакет_ - `com.helge.droiddashcam`
+_Пакет (package name)_ - `com.helge.droiddashcam`
 
-_Клас активності_ - `com.helge.droiddashcam.ui.ActivityStartRecording`
+_Клас активності (Activity)_ - `com.helge.droiddashcam.ui.ActivityStartRecording`
 
-_Дія_ - `com.helge.droiddashcam.START_RECORDING` або `com.helge.droiddashcam.STOP_RECORDING`
+_Дія (Intent Action)_ - `com.helge.droiddashcam.START_RECORDING` або `com.helge.droiddashcam.STOP_RECORDING`
 
 Приклад початку запису за допомогою **Automate**:
 
