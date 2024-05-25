@@ -98,7 +98,7 @@ _Пакет (package name)_ - `com.helge.droiddashcam`
 
 _Класс активности (Activity)_ — `com.helge.droiddashcam.ui.ActivityStartRecording`
 
-_Действие (Intent)_ — `com.helge.droiddashcam.START_RECORDING` или `com.helge.droiddashcam.STOP_RECORDING`
+_Действие (Intent Action)_ — `com.helge.droiddashcam.START_RECORDING` или `com.helge.droiddashcam.STOP_RECORDING`
 
 Пример запуска записи с помощью **Automate**:
 
