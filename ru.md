@@ -92,13 +92,13 @@
 
 ### В: Запуск/остановка записи из другого приложения (Tasker, Automate), это работает и на Android 14.
 
-**О:** Вы можете начать/остановить запись из другого приложения, запустив активность видеорегистратора Droid с помощью «Намерения»:
+**О:** Вы можете начать/остановить запись из другого приложения, запустив Activity приложения с помощью Intent:
 
-_Пакет_ - `com.helge.droiddashcam`
+_Пакет (package name)_ - `com.helge.droiddashcam`
 
-_Класс активности_ — `com.helge.droiddashcam.ui.ActivityStartRecording`
+_Класс активности (Activity)_ — `com.helge.droiddashcam.ui.ActivityStartRecording`
 
-_Действие_ — `com.helge.droiddashcam.START_RECORDING` или `com.helge.droiddashcam.STOP_RECORDING`
+_Действие (Intent)_ — `com.helge.droiddashcam.START_RECORDING` или `com.helge.droiddashcam.STOP_RECORDING`
 
 Пример запуска записи с помощью **Automate**:
 
