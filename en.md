@@ -84,7 +84,7 @@ If you already have such device then you can just try it. But if are just going 
 
 **A:** Videos are saved locally but please use Google Drive / OneDrive apps to backup your videos or any other cloud apps. If you had them installed before, please check those apps (they may have sync your videos already, if not then just add the folder of app videos folder to the cloud app)
 
-### Q: CAN'T PLAY VIDEO, BROKEN VIDEO FILE, UNPLAYABLE, RESTORE VIDEO FILE
+### Q: CAN'T PLAY VIDEO, BROKEN VIDEO FILE, RESTORE VIDEO FILE
 
 **A:** You can try to play them on PC, also you can try to restore broken files using some recover video apps (available for Android and Windows), such apps need any other unbroken video with similar quality (just copy a video from app folder) to fix a broken one.
 
