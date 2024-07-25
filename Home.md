@@ -58,10 +58,13 @@ Solutions: try to format it, limit the maximum volume for video recording on the
 
 ### Q: The App, Camera or GPS does not work in the background, after a while the camera/app in the background turns off, error happens.
 
-**A:** It only depends on user's phone, because it's a system error and the application cannot control it in any way. Often such problems happen with Huawei and also with other Chinese devices. On Samsung (at least with S series) and Pixel it should work without problems in the background.
+**A:** Usually it depends a device itself, because it's a system error and the application cannot control it in any way. Often such problems happen with Huawei and also with other Chinese devices which limit functioniton of the apps in the background. On Samsung (at least with S series) and Pixel it should work without problems in the background.
+
 Possible solutions: it's important to exclude the app from battery optimization - make it **unrestricted** (energy battery saving) and other background restrictions (if available on your phone) so that the app can run in the background without interruption. Also please read about your phone at https://dontkillmyapp.com/
 
 ![Disabe battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/battery_optimization.jpg)
+
+![Background Autostart](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/background_autostart.jpg)
 
 ### Q: GPS - bad speed values, GPS accuracy, no updates
 
