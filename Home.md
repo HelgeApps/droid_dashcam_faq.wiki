@@ -64,7 +64,7 @@ Possible solutions: it's important to exclude the app from battery optimization 
 
 ![Disabe battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/battery_optimization.jpg)
 
-![Background Autostart](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/background_autostart.jpg)
+![Background Autostart](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/background_autostart.png)
 
 ### Q: GPS - bad speed values, GPS accuracy, no updates
 
