@@ -124,7 +124,7 @@ For both Automate and Tasker apps you need to grant "Appear on top" permission:
 
 ### Q: NIGHT RECORDING
 
-**A:** To improve recording in the dark, select the correct FPS range - the first value should be minimal, the second higher, for example 8-30, 8-24, 5-24, 10-24. Lower value is usually set for night mode because it improves visibility. Also select infinity focus for night mode. Then it all depends on the phone, the app can't change camera hardware to make it recording better or worse in the dark.
+**A:** To improve recording in the dark, select the correct FPS range - the first value should be minimal, the second higher, for example 8-30, 8-24, 5-24, 10-24. Lower value is usually set for night mode because it improves visibility. Also select infinity focus for night mode.
 
 ### Q: PHONE CALL - AUDIO RECORDING NOT WORKING DURING A PHONE CALL (also some devices may not allow camera to be running at this time as well)
 
