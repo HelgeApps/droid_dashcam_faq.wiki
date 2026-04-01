@@ -97,6 +97,7 @@ https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2
 In Droid Dashcam, you can switch location providers in **App → Settings → Location (GPS)**.
 
 If the speed values are bad, try the old **Location Manager** provider.
+
 If the values are always zero or are rarely updated, then try the new **Fused Location Provider API** provider.
 
 For best accuracy:
