@@ -35,7 +35,7 @@ To reduce battery usage and heat, try the following:
 - **Recommended:** Disable address subtitles in **App → Settings → Subtitles Settings → Subtitles Address Overlay** and in **Interface settings**. Address lookup uses cellular data. You can also increase the update frequency to reduce usage.
 - Disable audio recording in **App → Settings → Audio Settings → Audio recording**.
 - Record with the screen turned off or reduce screen brightness.
-- Use only GPS satellites for location (disable cellular network assistance): go to **App → Settings → Other settings**, set **Location provider method** to "Location Manager", and enable **Update location using GPS only**. This can also improve GPS accuracy and speed.
+- Use only GPS satellites for location (disable cellular network assistance): go to **App → Settings → Recording Settings**, set **Location provider method** to "Location Manager", and enable **Update location using GPS only**. This can also improve GPS accuracy and speed.
 
 Always use a good quality car charger to ensure the phone charges properly (to prevent it from charging too slowly) while recording.
 
@@ -59,7 +59,7 @@ https://play.google.com/store/apps/details?id=com.helge.dualcameravideorecorder
 
 Solutions:
 - Try formatting the SD card (back up important files first).
-- Limit the maximum memory used for videos in **App → Settings → Other settings → Max memory of all videos**. Do not let the app fill the entire card.
+- Limit the maximum memory used for videos in **App → Settings → Recording Settings → Max memory of all videos**. Do not let the app fill the entire card.
 - Try a different, higher-quality SD card (better speed class or different brand).
 - Record to the phone's internal storage instead of the microSD card.
 - Some users have fixed corrupted cards by connecting them to a PC and deleting the latest problematic recordings (without full formatting).
@@ -82,6 +82,8 @@ Samsung (S series) and Pixel devices generally handle background operation well.
 - Read more about your specific device at https://dontkillmyapp.com/
 
 ![Disable battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/battery_optimization.jpg)
+
+Allow Background autostart:
 
 ![Background Autostart](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/background_autostart.png)
 
@@ -153,7 +155,7 @@ You can also try the online tool https://fix.video/, but local repair apps are u
 ![Tasker - Action Edit part 1](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_1.jpg)
 ![Tasker - Action Edit part 2](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_2.jpg)
 
-Both this app and your automation app must be granted the **"Appear on top"** (overlay) permission.
+Both Droid Dashcam app and your automation app must be granted the **"Appear on top"** (overlay) permission.
 
 ![Appear On Top permission](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_3.jpg)
 ![Appear On Top permission](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Appear_On_Top.jpg)
@@ -184,5 +186,5 @@ Both this app and your automation app must be granted the **"Appear on top"** (o
 ### Q: Hide videos from media scanner so they do not appear in other gallery apps
 
 **A:** 
-- Choose a private folder (not DCIM or Movies) for recordings in **App → Settings → Other Settings**.
+- Choose a private folder (not DCIM or Movies) for recordings in **App → Settings → Recording Settings**.
 - Or create an empty file named `.nomedia` (with dot prefix) inside your recordings folder. This prevents other media apps from scanning and displaying the videos.
