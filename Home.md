@@ -33,7 +33,7 @@ To reduce battery usage and heat, try the following:
 - Disable GPS completely if you only need timestamp information (disable in both Subtitles settings and Interface settings).
 - Lower the video resolution in **App → Settings → Video Settings → Video resolution** (default is usually 1920x1080).
 - Reduce the maximum FPS in **App → Settings → Video Settings → Max frames per second** (e.g., set to 30 or 24 instead of 60).
-- **Recommended:** Disable address subtitles in **App → Settings → Subtitles Settings → Subtitles Address Overlay** and in **Interface settings**. Address lookup uses cellular data. You can also increase the update frequency to reduce usage.
+- **Recommended:** Disable address subtitles in **App → Settings → Subtitles Settings → Subtitles Address Overlay** and in **Interface settings**. Address lookup uses cellular data. Or you can increase the update frequency to reduce usage.
 - Disable audio recording in **App → Settings → Audio Settings → Audio recording**.
 - Record with the screen turned off or reduce screen brightness.
 - Use only GPS satellites for location (disable cellular network assistance): go to **App → Settings → Recording Settings**, set **Location provider method** to "Location Manager", and enable **Update location using GPS only**. This can also improve GPS accuracy and speed calculation.
