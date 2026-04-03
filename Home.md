@@ -29,6 +29,7 @@ All these components consume significant battery power and can cause the device 
 
 To reduce battery usage and heat, try the following:
 
+- To help reduce overheating, we recommend using a cooling car mount.
 - Disable GPS completely if you only need timestamp information (disable in both Subtitles settings and Interface settings).
 - Lower the video resolution in **App → Settings → Video Settings → Video resolution** (default is usually 1920x1080).
 - Reduce the maximum FPS in **App → Settings → Video Settings → Max frames per second** (e.g., set to 30 or 24 instead of 60).
