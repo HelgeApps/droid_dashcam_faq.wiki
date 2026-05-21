@@ -31,7 +31,7 @@ To reduce battery usage and heat, try the following:
 
 - To help reduce overheating, we **strongly recommend using a cooling car mount**.  
   Phones are often dark-colored and absorb a lot of heat when placed on the dashboard in direct sunlight. A protective case can further reduce the phone’s ability to dissipate heat. Consider using a thinner case or removing the case during recording if possible.
-- Close unnecessary apps, especially navigation (Google Maps, Waze, etc.) and music streaming apps. Running the dashcam together with navigation + music dramatically increases CPU usage, which leads to faster battery drain and much higher heat.
+- Close other apps if possible, especially navigation (Google Maps, Waze, etc.) and music streaming apps. Running the dashcam together with navigation + music dramatically increases CPU usage, which leads to faster battery drain and much higher heat.
 - Disable GPS completely if you only need timestamp information (disable in both Subtitles settings and Interface settings).
 - Lower the video resolution in **App → Settings → Video Settings → Video resolution**.  
   Higher resolution dramatically increases processing load because the app has to capture, process, and encode **far more pixels** every frame.  
