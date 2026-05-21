@@ -65,7 +65,7 @@ Most of these devices offer options to allow background activity and auto-launch
 - Allow **Background autostart** (may also be called "Autolaunch" or "App launch") for the app in System Settings (often available on Xiaomi, Huawei, and Honor devices).
   At **System Settings → Apps → Background autostart** or **System Settings → Battery → App launch**.
 - The app also has an option **"Automatically resume video recording after unexpected app process restart"** in **App → Settings → Recording Settings** (disabled by default). It can automatically detect when the system restarts the app and will suggest enabling this option.
-- Disable "Manage app if unused" in **App info** (this prevents the system from putting the app into deep sleep mode)..  
+- Disable "Manage app if unused" in **App info** (this prevents the system from putting the app into deep sleep mode).
   This is recommended if you don’t use the app for long periods but want it to start instantly when needed (for example, to begin recording right away with all previously granted permissions). Leaving this option enabled can put the app into deep sleep mode, causing delays or failures when you need it.
 - Read detailed instructions for your specific device: [https://dontkillmyapp.com/](https://dontkillmyapp.com/)
 
