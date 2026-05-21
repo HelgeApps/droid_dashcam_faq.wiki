@@ -69,7 +69,7 @@ Samsung (S series) та Pixel пристрої загалом добре пра�
   Це рекомендується, якщо ви не користуєтеся додатком тривалий час, але хочете, щоб він запускався миттєво, коли потрібно (наприклад, для початку запису з усіма раніше наданими дозволами). Якщо опція увімкнена, система може перевести додаток у режим глибокого сну, що призводить до затримок або збоїв.
 - Детальні інструкції для вашого пристрою: [https://dontkillmyapp.com/](https://dontkillmyapp.com/)
 
-![Disable battery optimization](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/battery_optimization.jpg)
+![Disable battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/battery_optimization.jpg)
 
 Дозволити фонову активність (Motorola, Oppo, realme, OnePlus) - **Інформація про додаток → Використання батареї**:
 ![Allow background activity](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/app_info_battery_usage_coloros.webp)
