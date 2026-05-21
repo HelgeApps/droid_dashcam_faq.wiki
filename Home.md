@@ -25,7 +25,7 @@ Most other manufacturers (especially Chinese brands) hide the ultra-wide camera 
 - Microphone (audio recording — you can disable this)
 - Android media recorder (uses CPU and GPU to encode video and draw subtitles on every frame)
 
-All these components consume significant battery power and can cause the device to heat up.
+All these components consume significant battery power when all enabled and can cause the device to heat up.
 
 To reduce battery usage and heat, try the following:
 
