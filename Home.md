@@ -69,10 +69,10 @@ Most of these devices offer options to allow background activity and auto-launch
   This is recommended if you don’t use the app for long periods but want it to start instantly when needed (for example, to begin recording right away with all previously granted permissions). Leaving this option enabled can put the app into deep sleep mode, causing delays or failures when you need it.
 - Read detailed instructions for your specific device: [https://dontkillmyapp.com/](https://dontkillmyapp.com/)
 
-![Disable battery optimization](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/app_info_battery_usage_coloros.webp)
+![Disable battery optimization](https://github.com/HelgeApps/background_video_recorder_faq/raw/main/battery_optimization.jpg)
 
 Allow background activity (Motorola, Oppo, realme, OnePlus) at **App info → Battery usage**:
-![Allow background activity](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/background_autostart.png)
+![Allow background activity](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/app_info_battery_usage_coloros.webp)
 
 Allow Background autostart (Xiaomi / Poco example) at **System Settings → Apps → Background autostart**:
 ![Background Autostart](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/background_autostart.png)
