@@ -41,7 +41,7 @@ To reduce battery usage and heat, try the following:
   This roughly **quadruples** the GPU/CPU work for encoding, leading to much higher battery drain and heat.
 - Reduce the maximum FPS in **App → Settings → Video Settings → Max frames per second** (e.g., set to 30 or 24 instead of 60).
 - **Recommended:** Disable address subtitles in **App → Settings → Subtitles Settings → Subtitles Address Overlay** and in **Interface settings**. Address lookup uses cellular data. Or you can increase the update frequency to reduce usage.
-- Disable audio recording in **App → Settings → Audio Settings → Audio recording**.
+- Disable audio recording (if not important) in **App → Settings → Audio Settings → Audio recording**.
 - Record with the screen turned off or reduce screen brightness.
 - Use only GPS satellites for location (disable cellular network assistance): go to **App → Settings → Recording Settings**, set **Location provider method** to "Location Manager", and enable **Update location using GPS only**. This can also improve GPS accuracy and speed calculation.
 - Always use a **good quality car charger** to ensure the phone charges properly while recording (to prevent it from charging too slowly).  
