@@ -164,6 +164,9 @@ https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2
 - (порожнє) — переключити запис
 - `com.helge.droiddashcam.START_RECORDING_SERVICE` — запустити службу автозапису
 
+Ви також можете додати додатковий параметр `CAMERA_ID` (String), щоб використовувати певну камеру.
+Ви можете знайти ідентифікатори (ID) камер у спливаючому вікні вибору камер у додатку.
+
 **Приклади:**
 
 **Automate:** (додайте блок дії **App start**)
@@ -172,11 +175,23 @@ https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2
 ![Automate - start recording](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.jpg)
 ![Automate - App Start settings](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_2.jpg)
 
+CAMERA_ID приклад:
+
+`{"CAMERA_ID": "0"}`
+
+![Automate - CAMERA_ID](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_CAMERA_ID.webp)
+
 **Tasker:** (додайте дію **Send Intent**)
 
 ![Tasker - add Send Intent action](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_0.png)
 ![Tasker - Action Edit part 1](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_1.jpg)
 ![Tasker - Action Edit part 2](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_2.jpg)
+
+CAMERA_ID приклад:
+
+`CAMERA_ID:(String) 0`
+
+![Tasker - CAMERA_ID](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_CAMERA_ID.webp)
 
 І додатку Droid Dashcam, і вашому додатку автоматизації потрібно надати дозвіл **«Поверх інших додатків»** (overlay).
 

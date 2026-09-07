@@ -164,6 +164,9 @@ https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2
 - (пустое) — переключить запись
 - `com.helge.droiddashcam.START_RECORDING_SERVICE` — запустить службу автозаписи
 
+Также можно добавить дополнительный параметр CAMERA_ID (строка), чтобы использовать конкретную камеру.
+Идентификаторы (ID) камер можно найти во всплывающем окне выбора камеры в приложении.
+
 **Примеры:**
 
 **Automate:** (добавьте блок действия **App start**)
@@ -172,11 +175,23 @@ https://play.google.com/store/apps/details?id=com.eclipsim.gpsstatus2
 ![Automate - start recording](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_1.jpg)
 ![Automate - App Start settings](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_2.jpg)
 
+CAMERA_ID пример:
+
+`{"CAMERA_ID": "0"}`
+
+![Automate - CAMERA_ID](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Automate_CAMERA_ID.webp)
+
 **Tasker:** (добавьте действие **Send Intent**)
 
 ![Tasker - add Send Intent action](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_0.png)
 ![Tasker - Action Edit part 1](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_1.jpg)
 ![Tasker - Action Edit part 2](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_2.jpg)
+
+CAMERA_ID пример:
+
+`CAMERA_ID:(String) 0`
+
+![Tasker - CAMERA_ID](https://github.com/HelgeApps/droid_dashcam_faq/raw/main/Tasker_CAMERA_ID.webp)
 
 И приложению Droid Dashcam, и вашему приложению автоматизации нужно дать разрешение **«Поверх других приложений»** (overlay).
 
